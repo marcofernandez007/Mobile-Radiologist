@@ -40,8 +40,7 @@ class MyHomePage extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.all(20),
               child: Text(
-                'a radiology app using the new medgamma 1.5 model as backend from Huggingface or wherever you find it, that users can run locally and natively on mobile Android and IOS to safely have it analyze any MRI, eco etc
-',
+                'An AI radiologist app using the new medGemma 1.5 from huggingface or wherever you find it, coded in flutter so that it can be used natively both on Android and IoS to analyze any MRI, Xray, eco etc. directly on a mobile device even in offline mode.',
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
